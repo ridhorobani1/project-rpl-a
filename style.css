@@ -1,0 +1,79 @@
+:root{
+    --pr-color:#048853;
+}
+body{
+    font-family: "Poppins";
+    background-color: #e5e5e5;
+    
+}
+/* NAVBAR */
+.navbar-brand{
+    font-size: 20px;
+    font-weight: 700;
+}
+.nav-link{
+    font-size: 16px;
+    font-weight: 400;
+}
+.nav-link.active{
+    font-size: 16px;
+    font-weight: 700;
+}
+.btn-msk{
+    width: 133px;
+    height: 40px;
+    background-color: #fff;
+    border: none;
+    color: var(--pr-color);
+    font-size: 16px;
+    font-weight: 700;
+}
+.btn-daftar{
+    width: 133px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 400;
+}
+/* NAVBAR END */
+#hero{
+    background:linear-gradient(160deg,var(--pr-color),#000);
+    height: 100vh;
+}
+.text-hero h1{
+    font-size: 50px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 70px;
+}
+.text-hero p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    line-height: 28px;
+    width: 85%;
+}
+.btn-lg{
+    width: 237px;
+    height: 70px;
+    background-color: #fff;
+    border: none;
+    color: var(--pr-color);
+    font-size: 16px;
+    font-weight: 700;
+}
+.navbar{
+    z-index: 5;
+}
+*{
+    z-index: 2;
+}
+.accen-banner{
+    z-index: 1;
+}
+#our-service{
+    height: 100vh;
+                
+}
